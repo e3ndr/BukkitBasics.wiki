@@ -14,7 +14,7 @@ public class Example implements BukkitBasicsIntegrate {
 	}
 }
 // END OF CLASS
-Integration.register("com.example.Integration.Example");```
+Integration.register("com.example.Integration.Example"); // throws ClassNotFoundException, NoSuchMethodException, SecurityException```
 Of course change your variables and check for "BukkitBasics."
 By implemeting this and adding your own conditions you can do special checks with your plugin, if a user runs /home on land that people should not be able to you can deny them by returning false.
 ***
